@@ -1,0 +1,80 @@
+:root {
+    --primary-color: #0d6efd;
+    --success-color: #198754;
+}
+
+body {
+    background-color: #f8f9fa;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+.card {
+    border: none;
+    border-radius: 1rem;
+    overflow: hidden;
+}
+
+.card-header {
+    border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+/* Multi-step animations */
+.step {
+    animation: fadeIn 0.4s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Rating Buttons */
+.rating-group .btn {
+    width: 50px;
+    height: 50px;
+    line-height: 35px;
+    border-radius: 50%;
+    margin: 0 5px;
+    font-weight: bold;
+    transition: all 0.2s;
+}
+
+.rating-group .btn:hover {
+    background-color: #e9ecef;
+}
+
+.btn-check:checked+.btn-outline-secondary {
+    background-color: var(--primary-color);
+    border-color: var(--primary-color);
+    color: white;
+}
+
+.table-responsive::-webkit-scrollbar {
+    height: 8px;
+}
+
+.table-responsive::-webkit-scrollbar-thumb {
+    background: #dee2e6;
+    border-radius: 4px;
+}
+
+.progress {
+    background-color: #e9ecef;
+    border-radius: 10px;
+}
+
+.progress-bar {
+    border-radius: 10px;
+    transition: width 0.4s ease;
+}
+
+.opacity-75 {
+    opacity: 0.75;
+}

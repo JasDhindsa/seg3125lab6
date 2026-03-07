@@ -1,0 +1,87 @@
+[
+  {
+    "id": 1772480390526,
+    "fullName": "John Doe",
+    "email": "aeaaf@sa.ca",
+    "colorPreference": "Red",
+    "features": [
+      "Analytics"
+    ],
+    "platformUsed": "macOS",
+    "rating": 1,
+    "submittedAt": "2026-03-02T19:39:50.526Z"
+  },
+  {
+    "id": 1772480534979,
+    "fullName": "asd",
+    "email": "asdf@ad.ca",
+    "colorPreference": "Blue",
+    "features": [
+      "Cloud"
+    ],
+    "platformUsed": "macOS",
+    "rating": 5,
+    "submittedAt": "2026-03-02T19:42:14.979Z"
+  },
+  {
+    "id": 1772480611848,
+    "fullName": "sef",
+    "email": "sA@a.ca",
+    "colorPreference": "Blue",
+    "features": [
+      "Mobile"
+    ],
+    "platformUsed": "Linux",
+    "rating": 1,
+    "submittedAt": "2026-03-02T19:43:31.848Z"
+  },
+  {
+    "id": 1772480724437,
+    "fullName": "Jas",
+    "email": "ghf@5.ca",
+    "colorPreference": "Blue",
+    "features": [
+      "Analytics"
+    ],
+    "platformUsed": "macOS",
+    "rating": 3,
+    "submittedAt": "2026-03-02T19:45:24.437Z"
+  },
+  {
+    "id": 1772480980366,
+    "fullName": "asd",
+    "email": "asd#a@asda.ca",
+    "colorPreference": "Blue",
+    "features": [
+      "Cloud"
+    ],
+    "platformUsed": "Linux",
+    "rating": 5,
+    "submittedAt": "2026-03-02T19:49:40.366Z"
+  },
+  {
+    "id": 1772899896618,
+    "fullName": "John Doe",
+    "email": "adfasdf@gmail.com",
+    "colorPreference": "Blue",
+    "features": [
+      "Analytics",
+      "Cloud"
+    ],
+    "platformUsed": "Windows",
+    "rating": 4,
+    "submittedAt": "2026-03-07T16:11:36.618Z"
+  },
+  {
+    "id": 1772899971734,
+    "fullName": "Teddy Bear",
+    "email": "teddy.bear@gmail.com",
+    "colorPreference": "Blue",
+    "features": [
+      "Mobile"
+    ],
+    "platformUsed": "Mobile",
+    "rating": 3,
+    "submittedAt": "2026-03-07T16:12:51.734Z"
+  }
+]
